@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IQFinance — умный ИИ-банк для финансовой грамотности</title>
+    <meta
+      name="description"
+      content="IQFinance автоматически распределяет доход по модели 50/30/20, включает накопительный режим и ИИ-трейдера, чтобы вы жили в балансе и приумножали капитал."
+    />
+    <meta name="theme-color" content="#0ea5a8" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к контенту</a>
+
+    <header class="nav" id="top">
+      <div class="container nav__inner">
+        <a class="brand" href="#top" aria-label="IQFinance — на главную">
+          <span class="brand__mark" aria-hidden="true">
+            <span class="brand__dot"></span>
+          </span>
+          <span class="brand__text">IQFinance</span>
+        </a>
+
+        <nav class="nav__links" aria-label="Основная навигация">
+          <a href="#benefits">Преимущества</a>
+          <a href="#numbers">Цифры</a>
+          <a href="#how">Как это работает</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#pricing">Тарифы</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="nav__actions">
+          <a class="btn btn--ghost btn--sm" href="#pricing">Смотреть тарифы</a>
+          <button
+            class="burger"
+            type="button"
+            aria-label="Открыть меню"
+            aria-controls="mobileMenu"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu" hidden>
+        <div class="container mobile-menu__inner">
+          <a href="#benefits">Преимущества</a>
+          <a href="#numbers">Цифры</a>
+          <a href="#how">Как это работает</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#pricing">Тарифы</a>
+          <a href="#faq">FAQ</a>
+          <div class="mobile-menu__cta">
+            <a class="btn btn--primary" href="#cta">Начать бесплатно</a>
+            <a class="btn btn--ghost" href="#pricing">Тарифы</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Главная секция">
+        <div class="hero__bg" aria-hidden="true">
+          <div class="blob blob--a"></div>
+          <div class="blob blob--b"></div>
+          <div class="dot-grid"></div>
+        </div>
+
+        <div class="container hero__inner">
+          <div class="hero__left">
+            <div class="badge">
+              <span class="badge__ping" aria-hidden="true"></span>
+              <span class="badge__text">ИИ-распределение дохода 50/30/20 в реальном времени</span>
+            </div>
+
+            <h1 class="h1">
+              Превратите доход в <span class="grad">умную финансовую систему</span>
+              с балансом жизни, удовольствий и будущего
+            </h1>
+
+            <p class="lead">
+              Когда деньги поступают на счёт, IQFinance сам делит их по стратегии 50/30/20:
+              обязательные расходы, личный комфорт и инвестиции. Вы тратите осознанно,
+              копите дисциплинированно и приумножаете капитал с ИИ.
+            </p>
+
+            <ul class="checks" aria-label="Ключевые преимущества">
+              <li>
+                <span class="check" aria-hidden="true">✓</span>
+                50% автоматически направляется на обязательные расходы и стабильность
+              </li>
+              <li>
+                <span class="check" aria-hidden="true">✓</span>
+                30% на комфорт: траты, накопительный режим и персональный ИИ-трейдер
+              </li>
+              <li>
+                <span class="check" aria-hidden="true">✓</span>
+                20% в сбережения и инвестиции: акции, сырьё и криптовалюты
+              </li>
+            </ul>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#cta">Начать бесплатно</a>
+              <a class="btn btn--ghost" href="#how">Посмотреть как работает</a>
+            </div>
+
+            <div class="social-proof" aria-label="Довольные клиенты">
+              <div class="avatars" aria-hidden="true">
+                <span class="avatar avatar--a">АК</span>
+                <span class="avatar avatar--b">МС</span>
+                <span class="avatar avatar--c">ДН</span>
+                <span class="avatar avatar--d">ЕР</span>
+              </div>
+              <div class="social-proof__text">
+                <strong>1200+</strong> довольных клиентов
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__right">
+            <div class="photo-wrap">
+              <div class="photo-blob" aria-hidden="true"></div>
+              <div class="photo-border" aria-hidden="true"></div>
+              <img
+                class="photo"
+                src="https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?auto=format&fit=crop&w=1400&q=80"
+                alt="Человек анализирует финансовый план"
+                loading="eager"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+
+              <div class="float-card reveal">
+                <div class="float-card__top">
+                  <div class="mini-metric">
+                <span class="mini-metric__label">Средняя доходность ИИ-стратегий</span>
+                <span class="mini-metric__value">+18.7%</span>
+                  </div>
+                  <div class="stars" aria-label="5 звёзд">
+                    <span aria-hidden="true">★★★★★</span>
+                  </div>
+                </div>
+                <div class="float-card__line"></div>
+                <div class="float-card__bottom">
+                  <span class="tag">Spot AI</span>
+                  <span class="tag">Автосделки</span>
+                  <span class="tag">Риск-контроль</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-panel reveal">
+              <div class="mini-panel__title">Прогресс крупной цели</div>
+              <div class="mini-panel__value">
+                $680,000 / $1,000,000 <span class="muted">в накопительном режиме</span>
+              </div>
+              <div class="progress" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100">
+                <span style="width: 68%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Партнёры и бренды">
+        <div class="container">
+          <div class="marquee__track" aria-hidden="true">
+            <div class="marquee__row">
+              <span>Visa</span><span>Mastercard</span><span>Binance</span><span>Bybit</span><span>NASDAQ</span><span>S&amp;P 500</span><span>BlackRock</span><span>Coinbase</span><span>Bloomberg</span><span>TradingView</span>
+            </div>
+            <div class="marquee__row">
+              <span>Visa</span><span>Mastercard</span><span>Binance</span><span>Bybit</span><span>NASDAQ</span><span>S&amp;P 500</span><span>BlackRock</span><span>Coinbase</span><span>Bloomberg</span><span>TradingView</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="benefits" aria-label="Преимущества">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">
+              Инструменты, которые превращают доход в <span class="grad">системный рост</span>
+            </h2>
+            <p class="sub">
+              IQFinance совмещает банковую логику, ИИ-аналитику и автоматические действия для дисциплины и пассивного дохода.
+            </p>
+          </div>
+
+          <div class="grid6">
+            <article class="card reveal">
+              <div class="icon-pill" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 12l2-2 4 4L19 4l2 2-12 12L3 12z" />
+                </svg>
+              </div>
+              <h3>Автораспределение 50/30/20</h3>
+              <p>Каждое поступление мгновенно делится на жизнь, комфорт и будущий капитал.</p>
+            </article>
+
+            <article class="card reveal">
+              <div class="icon-pill" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19V5" />
+                  <path d="M8 19V9" />
+                  <path d="M12 19V13" />
+                  <path d="M16 19V7" />
+                  <path d="M20 19V11" />
+                </svg>
+              </div>
+              <h3>ИИ-анализ расходов</h3>
+              <p>Система находит слабые места в бюджете и подсказывает, где реально сэкономить.</p>
+            </article>
+
+            <article class="card reveal">
+              <div class="icon-pill" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3v18" />
+                  <path d="M7 8l5-5 5 5" />
+                </svg>
+              </div>
+              <h3>Накопления до результата</h3>
+              <p>Создайте цель любого масштаба и накапливайте автоматически до достижения суммы.</p>
+            </article>
+
+            <article class="card reveal">
+              <div class="icon-pill" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a7 7 0 0 0-7 7v3a7 7 0 0 0 14 0V9a7 7 0 0 0-7-7z" />
+                  <path d="M8 21h8" />
+                </svg>
+              </div>
+              <h3>Блокировка под цель</h3>
+              <p>Деньги под крупную цель защищены от спонтанных трат и работают на дисциплину.</p>
+            </article>
+
+            <article class="card reveal">
+              <div class="icon-pill" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 7l-8 8-4-4" />
+                  <path d="M4 17h16" />
+                </svg>
+              </div>
+              <h3>Персональный ИИ-трейдер</h3>
+              <p>Настраивайте спот-стратегии: ИИ покупает и продаёт активы по заданным правилам.</p>
+            </article>
+
+            <article class="card reveal">
+              <div class="icon-pill" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z" />
+                  <path d="M3 12l9 4.5 9-4.5" />
+                  <path d="M3 16.5l9 4.5 9-4.5" />
+                </svg>
+              </div>
+              <h3>Инвестиции в будущее</h3>
+              <p>ИИ предлагает идеи по акциям, сырью и криптовалюте для долгосрочного роста.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="numbers" id="numbers" aria-label="Цифры">
+        <div class="container numbers__inner reveal">
+          <div class="metric">
+            <div class="metric__value">
+                <span class="count" data-count="50" data-suffix="%">0</span>
+            </div>
+            <div class="metric__label">дохода автоматически уходит на базовые потребности</div>
+          </div>
+          <div class="metric">
+            <div class="metric__value">
+                <span class="count" data-count="1200" data-suffix="+">0</span>
+            </div>
+            <div class="metric__label">пользователей управляют деньгами по системе IQFinance</div>
+          </div>
+          <div class="metric">
+            <div class="metric__value">
+                <span class="count" data-count="30" data-suffix="%">0</span>
+            </div>
+            <div class="metric__label">дохода направляется на комфорт, хобби и умные сценарии</div>
+          </div>
+          <div class="metric">
+            <div class="metric__value">
+                <span class="count" data-count="20" data-suffix="%">0</span>
+            </div>
+            <div class="metric__label">стабильно инвестируется в сбережения и приумножение капитала</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section how" id="how" aria-label="Как это работает">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">Как IQFinance работает в реальной жизни — 3 шага</h2>
+            <p class="sub">Один входящий доход. Три умных направления. Постоянный прогресс.</p>
+          </div>
+
+          <div class="steps">
+            <article class="step reveal">
+              <div class="step__num">01</div>
+              <div class="step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 7h10" />
+                  <path d="M7 12h6" />
+                  <path d="M7 17h10" />
+                  <path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" />
+                </svg>
+              </div>
+              <h3>Получаете доход</h3>
+              <p>Например, $1,000: система фиксирует поступление и запускает ИИ-логику распределения.</p>
+            </article>
+
+            <div class="connector" aria-hidden="true"></div>
+
+            <article class="step reveal">
+              <div class="step__num">02</div>
+              <div class="step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19h16" />
+                  <path d="M6 17V7" />
+                  <path d="M12 17V5" />
+                  <path d="M18 17V9" />
+                </svg>
+              </div>
+              <h3>ИИ распределяет 50/30/20</h3>
+              <p>$500 на обязательные траты, $300 на комфорт и цели, $200 на инвестиционное будущее.</p>
+            </article>
+
+            <div class="connector" aria-hidden="true"></div>
+
+            <article class="step reveal">
+              <div class="step__num">03</div>
+              <div class="step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v20" />
+                  <path d="M7 6h10" />
+                  <path d="M7 18h10" />
+                  <path d="M9 10h6" />
+                  <path d="M9 14h6" />
+                </svg>
+              </div>
+              <h3>Капитал растёт автоматически</h3>
+              <p>Накопления блокируются до цели, а ИИ-трейдер и инвест-аналитика создают пассивный потенциал дохода.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reviews" aria-label="Отзывы">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">Отзывы клиентов IQFinance</h2>
+            <p class="sub">Люди отмечают главное: контроль, дисциплина и рост капитала без перегруза.</p>
+          </div>
+
+          <div class="grid3">
+            <article class="review reveal">
+              <div class="quote" aria-hidden="true">“</div>
+              <p>
+                Раньше зарплата растворялась. Теперь IQFinance сам делит доход по 50/30/20, и я
+                впервые стабильно закрываю обязательные траты без финансовой тревоги.
+              </p>
+              <div class="review__foot">
+                <div class="initials">А</div>
+                <div>
+                  <div class="name">Айгерим</div>
+                  <div class="stars small" aria-label="5 звёзд"><span aria-hidden="true">★★★★★</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="review reveal">
+              <div class="quote" aria-hidden="true">“</div>
+              <p>
+                Включил накопительный режим на крупную цель, и блокировка реально дисциплинирует.
+                Уже 7 месяцев не трогаю эти деньги и вижу чёткий прогресс к $1,000,000.
+              </p>
+              <div class="review__foot">
+                <div class="initials">М</div>
+                <div>
+                  <div class="name">Марат</div>
+                  <div class="stars small" aria-label="5 звёзд"><span aria-hidden="true">★★★★★</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="review reveal">
+              <div class="quote" aria-hidden="true">“</div>
+              <p>
+                Настроила ИИ-трейдера под умеренный риск для части 30%-категории. Приятно, что
+                он работает даже когда я занята, а у меня появляется дополнительный доход.
+              </p>
+              <div class="review__foot">
+                <div class="initials">Д</div>
+                <div>
+                  <div class="name">Дина</div>
+                  <div class="stars small" aria-label="5 звёзд"><span aria-hidden="true">★★★★★</span></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pricing" id="pricing" aria-label="Тарифы">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">Тарифы под ваш стиль управления деньгами</h2>
+            <p class="sub">Месяц — для старта. Год — для системного прогресса.</p>
+          </div>
+
+          <div class="billing reveal" aria-label="Переключатель тарифов">
+            <span class="muted">Месяц</span>
+            <button class="toggle" id="billingToggle" type="button" aria-pressed="false">
+              <span class="toggle__thumb" aria-hidden="true"></span>
+            </button>
+            <span class="muted">Год</span>
+            <span class="discount">-20% при оплате за год</span>
+          </div>
+
+          <div class="grid3 pricing__grid">
+            <article class="plan reveal" data-plan="start">
+              <h3>Старт</h3>
+              <p class="plan__desc">Для тех, кто хочет навести порядок.</p>
+              <div class="price">
+                <span class="price__value" data-month="0" data-year="0">0</span>
+                <span class="price__cur">$</span>
+                <span class="price__per muted">/ <span class="per-label">мес</span></span>
+              </div>
+              <ul class="list">
+                <li>Учёт доходов и расходов</li>
+                <li>Категории и базовые отчёты</li>
+                <li>1 финансовая цель</li>
+                <li>Экспорт в CSV</li>
+              </ul>
+              <a class="btn btn--ghost" href="#cta">Попробовать</a>
+            </article>
+
+            <article class="plan plan--popular reveal" data-plan="pro">
+              <div class="plan__badge">Популярный</div>
+              <h3>Pro</h3>
+              <p class="plan__desc">Лучший баланс аналитики и накоплений.</p>
+              <div class="price">
+                <span class="price__value" data-month="49" data-year="470">49</span>
+                <span class="price__cur">$</span>
+                <span class="price__per">/ <span class="per-label">мес</span></span>
+              </div>
+              <ul class="list">
+                <li>Умные подсказки и правила</li>
+                <li>Накопительный режим + блокировка</li>
+                <li>Автопополнение целей</li>
+                <li>Расширенная статистика</li>
+              </ul>
+              <a class="btn btn--primary btn--invert" href="#cta">Выбрать Pro</a>
+            </article>
+
+            <article class="plan reveal" data-plan="team">
+              <h3>Семья</h3>
+              <p class="plan__desc">Совместный бюджет и общие цели.</p>
+              <div class="price">
+                <span class="price__value" data-month="99" data-year="950">99</span>
+                <span class="price__cur">$</span>
+                <span class="price__per muted">/ <span class="per-label">мес</span></span>
+              </div>
+              <ul class="list">
+                <li>До 5 участников</li>
+                <li>Общие категории и лимиты</li>
+                <li>Цели для семьи</li>
+                <li>Сводные отчёты по ролям</li>
+              </ul>
+              <a class="btn btn--ghost" href="#cta">Подключить</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" aria-label="Частые вопросы">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">FAQ</h2>
+            <p class="sub">Отвечаем на вопросы, которые помогают начать без сомнений.</p>
+          </div>
+
+          <div class="accordion">
+            <details class="qa reveal">
+              <summary>
+                Как работает накопительный режим с блокировкой до цели?
+                <span class="chev" aria-hidden="true"></span>
+              </summary>
+              <div class="qa__body">
+                Вы задаёте сумму цели (например, $1,000,000) и пополняете её вручную или
+                автоматически. Эти средства блокируются и открываются после достижения цели,
+                что помогает сохранить дисциплину.
+              </div>
+            </details>
+
+            <details class="qa reveal">
+              <summary>
+                Можно ли менять проценты 50/30/20 под себя?
+                <span class="chev" aria-hidden="true"></span>
+              </summary>
+              <div class="qa__body">
+                Да. 50/30/20 — это базовая умная модель. Вы можете задать свою стратегию,
+                если хотите усилить накопления или увеличить инвестиционную часть.
+              </div>
+            </details>
+
+            <details class="qa reveal">
+              <summary>
+                Что делает ИИ-трейдер и можно ли ограничить риск?
+                <span class="chev" aria-hidden="true"></span>
+              </summary>
+              <div class="qa__body">
+                ИИ-трейдер выполняет только спот-сделки по вашим правилам: объём, активы,
+                лимиты и сценарий выхода. Вы контролируете риск-профиль и можете остановить
+                алгоритм в любой момент.
+              </div>
+            </details>
+
+            <details class="qa reveal">
+              <summary>
+                Куда инвестируются 20% категории “Будущее”?
+                <span class="chev" aria-hidden="true"></span>
+              </summary>
+              <div class="qa__body">
+                ИИ анализирует рынок и предлагает варианты: акции, сырьевые активы и
+                криптовалюты, включая Bitcoin. Итоговое решение всегда остаётся за вами.
+              </div>
+            </details>
+
+            <details class="qa reveal">
+              <summary>
+                IQFinance подходит новичкам в финансовой грамотности?
+                <span class="chev" aria-hidden="true"></span>
+              </summary>
+              <div class="qa__body">
+                Да. Интерфейс объясняет всё простым языком: куда уходят деньги, как работает
+                баланс категорий и какие действия улучшают ваш финансовый результат.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="cta" aria-label="Финальный призыв">
+        <div class="container cta__inner reveal">
+          <div class="cta__left">
+            <h2 class="h2 h2--white">
+              Начните вести бюджет сегодня — и почувствуйте спокойствие уже через неделю
+            </h2>
+            <p class="sub sub--white">
+              Оставьте email — пришлём доступ и короткий чек-лист “Как не срываться с накоплений”.
+            </p>
+          </div>
+
+          <form class="cta__form" action="#" method="post" onsubmit="return false">
+            <label class="sr-only" for="email">Email</label>
+            <input
+              id="email"
+              class="input"
+              type="email"
+              placeholder="Введите ваш email"
+              autocomplete="email"
+              required
+            />
+            <button class="btn btn--primary btn--solid" type="submit">
+              Получить доступ
+            </button>
+            <div class="tiny tiny--white">
+              Никакого спама. Только полезные материалы и доступ к продукту.
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" aria-label="Футер">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <div class="brand brand--footer">
+            <span class="brand__mark" aria-hidden="true"><span class="brand__dot"></span></span>
+            <span class="brand__text">IQFinance</span>
+          </div>
+          <p class="muted">
+            Финансовая грамотность, дисциплина и накопления — в одном понятном сервисе.
+          </p>
+          <div class="socials" aria-label="Социальные сети">
+            <a class="social" href="#" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <path d="M16 11.37a4 4 0 1 1-7.94 1.26A4 4 0 0 1 16 11.37z" />
+                <path d="M17.5 6.5h.01" />
+              </svg>
+            </a>
+            <a class="social" href="#" aria-label="Telegram" title="Telegram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13" />
+                <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+              </svg>
+            </a>
+            <a class="social" href="#" aria-label="YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 12s0-5-1-6-6-1-9-1-8 0-9 1-1 6-1 6 0 5 1 6 6 1 9 1 8 0 9-1 1-6 1-6z" />
+                <path d="M10 15l5-3-5-3v6z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__cols">
+          <div class="col">
+            <div class="col__title">Продукт</div>
+            <a href="#benefits">Преимущества</a>
+            <a href="#how">Как это работает</a>
+            <a href="#pricing">Тарифы</a>
+          </div>
+          <div class="col">
+            <div class="col__title">Материалы</div>
+            <a href="#faq">FAQ</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#cta">Получить доступ</a>
+          </div>
+          <div class="col">
+            <div class="col__title">Контакты</div>
+            <a href="mailto:hello@iqfinance.kz">hello@iqfinance.kz</a>
+            <a href="#">Политика конфиденциальности</a>
+            <a href="#">Пользовательское соглашение</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <span class="muted">© <span id="year"></span> IQFinance. Все права защищены.</span>
+        <a class="to-top" href="#top">Наверх</a>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
